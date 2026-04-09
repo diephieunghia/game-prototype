@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://b8isc3cucju8b"]
+
+[ext_resource type="PackedScene" uid="uid://blv75uytqviva" path="res://Node/Player.tscn" id="1_bexhn"]
+[ext_resource type="Script" uid="uid://csc01wx5qvmch" path="res://Code/Level.cs" id="1_t7iv1"]
+[ext_resource type="Texture2D" uid="uid://bbe3hp2jwlwpo" path="res://Image/wallpaperflare.com_wallpaper.jpg" id="3_2nifc"]
+
+[node name="Level" type="Node2D" unique_id=474356616]
+script = ExtResource("1_t7iv1")
+
+[node name="BackGround" type="Sprite2D" parent="." unique_id=718317219]
+position = Vector2(960, 540)
+texture = ExtResource("3_2nifc")
+
+[node name="Player" parent="." unique_id=1015609124 instance=ExtResource("1_bexhn")]
+position = Vector2(102, 84)

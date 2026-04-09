@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://blv75uytqviva"]
+
+[ext_resource type="Script" uid="uid://dh2jylqlg1870" path="res://Code/Player.cs" id="1_xhfnw"]
+[ext_resource type="PackedScene" uid="uid://b317ptrhxejdu" path="res://Node/Bullet.tscn" id="2_e6py5"]
+[ext_resource type="Texture2D" uid="uid://8jvcy0qnnm3e" path="res://Image/无标题.jpg" id="2_kpjcp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kpjcp"]
+
+[node name="Player" type="CharacterBody2D" unique_id=1938904 node_paths=PackedStringArray("muzzle")]
+script = ExtResource("1_xhfnw")
+speed = 60.0
+bulletScene = ExtResource("2_e6py5")
+muzzle = NodePath("Spawn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=886160579]
+scale = Vector2(6.4894943, 6.5356216)
+shape = SubResource("RectangleShape2D_kpjcp")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1957485476]
+rotation = 3.1415927
+scale = Vector2(0.20044771, 0.2018725)
+texture = ExtResource("2_kpjcp")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1086521904]
+scale = Vector2(1.0022385, 1.0093625)
+zoom = Vector2(0.5, 0.5)
+limit_smoothed = true
+
+[node name="Spawn" type="Node2D" parent="." unique_id=1536247267]
+position = Vector2(125, 0)

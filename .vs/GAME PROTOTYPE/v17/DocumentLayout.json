@@ -7,12 +7,16 @@
       "RelativeMoniker": "D:0:0:{F070CB90-3A83-431B-B310-1FA3FB239244}|Game prototype.csproj|solutionrelative:code\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{F070CB90-3A83-431B-B310-1FA3FB239244}|Game prototype.csproj|d:\\godot project\\game-prototype\\code\\level.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F070CB90-3A83-431B-B310-1FA3FB239244}|Game prototype.csproj|solutionrelative:code\\level.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{F070CB90-3A83-431B-B310-1FA3FB239244}|Game prototype.csproj|d:\\godot project\\game-prototype\\code\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F070CB90-3A83-431B-B310-1FA3FB239244}|Game prototype.csproj|solutionrelative:code\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F070CB90-3A83-431B-B310-1FA3FB239244}|Game prototype.csproj|d:\\godot project\\game-prototype\\code\\level.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F070CB90-3A83-431B-B310-1FA3FB239244}|Game prototype.csproj|solutionrelative:code\\level.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F070CB90-3A83-431B-B310-1FA3FB239244}|Game prototype.csproj|d:\\godot project\\game-prototype\\node\\spawnbullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F070CB90-3A83-431B-B310-1FA3FB239244}|Game prototype.csproj|solutionrelative:node\\spawnbullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,32 +26,45 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Level.cs",
-              "DocumentMoniker": "D:\\Godot project\\game-prototype\\Code\\Level.cs",
-              "RelativeDocumentMoniker": "Code\\Level.cs",
-              "ToolTip": "D:\\Godot project\\game-prototype\\Code\\Level.cs",
-              "RelativeToolTip": "Code\\Level.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAACAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-09T13:40:35.418Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "Bullet.cs",
               "DocumentMoniker": "D:\\Godot project\\game-prototype\\Code\\Bullet.cs",
               "RelativeDocumentMoniker": "Code\\Bullet.cs",
               "ToolTip": "D:\\Godot project\\game-prototype\\Code\\Bullet.cs",
               "RelativeToolTip": "Code\\Bullet.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-09T14:04:20.564Z",
+              "WhenOpened": "2026-04-14T16:02:55.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SpawnBullet.cs",
+              "DocumentMoniker": "D:\\Godot project\\game-prototype\\Node\\SpawnBullet.cs",
+              "RelativeDocumentMoniker": "Node\\SpawnBullet.cs",
+              "ToolTip": "D:\\Godot project\\game-prototype\\Node\\SpawnBullet.cs",
+              "RelativeToolTip": "Node\\SpawnBullet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T17:09:51.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Level.cs",
+              "DocumentMoniker": "D:\\Godot project\\game-prototype\\Code\\Level.cs",
+              "RelativeDocumentMoniker": "Code\\Level.cs",
+              "ToolTip": "D:\\Godot project\\game-prototype\\Code\\Level.cs",
+              "RelativeToolTip": "Code\\Level.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T13:40:35.418Z",
               "EditorCaption": ""
             },
             {
@@ -58,7 +75,7 @@
               "RelativeDocumentMoniker": "Code\\Player.cs",
               "ToolTip": "D:\\Godot project\\game-prototype\\Code\\Player.cs",
               "RelativeToolTip": "Code\\Player.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAqAAAAAAAAAA==",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-08T14:28:09.346Z",
               "EditorCaption": ""

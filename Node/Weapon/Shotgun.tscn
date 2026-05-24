@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dyg3g4ol3hkol"]
+
+[ext_resource type="PackedScene" uid="uid://degl7vm6lmmok" path="res://Node/Weapon/HandGun.tscn" id="1_5p84x"]
+[ext_resource type="Texture2D" uid="uid://yw74ih1288dc" path="res://Image/Gun pixel image/Shotgun-1.png" id="2_m5quy"]
+
+[node name="HandGun" unique_id=907590319 instance=ExtResource("1_5p84x")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=554246415]
+position = Vector2(-32, 0)
+texture = ExtResource("2_m5quy")

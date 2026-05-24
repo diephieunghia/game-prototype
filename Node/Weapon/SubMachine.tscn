@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://c6ph57t5tvle8"]
+
+[ext_resource type="PackedScene" uid="uid://degl7vm6lmmok" path="res://Node/Weapon/HandGun.tscn" id="1_spvpu"]
+[ext_resource type="Texture2D" uid="uid://wwulrlfdk8co" path="res://Image/Gun pixel image/SMG-1.png" id="2_ygp2l"]
+
+[node name="HandGun" unique_id=907590319 instance=ExtResource("1_spvpu")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=554246415]
+texture = ExtResource("2_ygp2l")

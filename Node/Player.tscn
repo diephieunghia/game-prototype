@@ -3,14 +3,22 @@
 [ext_resource type="Script" uid="uid://dh2jylqlg1870" path="res://Code/Player.cs" id="1_xhfnw"]
 [ext_resource type="PackedScene" uid="uid://b317ptrhxejdu" path="res://Node/Bullet.tscn" id="2_e6py5"]
 [ext_resource type="Texture2D" uid="uid://8jvcy0qnnm3e" path="res://Image/无标题.jpg" id="2_kpjcp"]
+[ext_resource type="PackedScene" uid="uid://degl7vm6lmmok" path="res://Node/Weapon/HandGun.tscn" id="3_bxj48"]
+[ext_resource type="Script" uid="uid://dp2dd50axcjhx" path="res://Node/SpawnBullet.cs" id="4_7l5dv"]
+[ext_resource type="Texture2D" uid="uid://bqqjwe6x3ext6" path="res://Image/crosshair.png" id="4_fwxjn"]
+[ext_resource type="PackedScene" uid="uid://c6ph57t5tvle8" path="res://Node/Weapon/SubMachine.tscn" id="4_keies"]
+[ext_resource type="PackedScene" uid="uid://dyg3g4ol3hkol" path="res://Node/Weapon/Shotgun.tscn" id="5_s04ro"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kpjcp"]
 
-[node name="Player" type="CharacterBody2D" unique_id=1938904 node_paths=PackedStringArray("muzzle")]
+[node name="Player" type="CharacterBody2D" unique_id=1938904 node_paths=PackedStringArray("SpawnRoot")]
 script = ExtResource("1_xhfnw")
-speed = 60.0
+speed = 500.0
+SpawnRoot = NodePath("Spawn Root")
 bulletScene = ExtResource("2_e6py5")
-muzzle = NodePath("Spawn")
+smoothRotation = 20.0
+fire_rate = 10.0
+Gun = Array[Object]([ExtResource("3_bxj48"), ExtResource("4_keies"), ExtResource("5_s04ro")])
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=886160579]
 scale = Vector2(6.4894943, 6.5356216)
@@ -26,5 +34,14 @@ scale = Vector2(1.0022385, 1.0093625)
 zoom = Vector2(0.5, 0.5)
 limit_smoothed = true
 
-[node name="Spawn" type="Node2D" parent="." unique_id=1536247267]
+[node name="Spawn Root" type="Node2D" parent="." unique_id=1536247267 node_paths=PackedStringArray("Child_Position")]
+script = ExtResource("4_7l5dv")
+Child_Position = NodePath("WeaponSlot")
+
+[node name="WeaponSlot" type="Node2D" parent="Spawn Root" unique_id=1941112400]
 position = Vector2(125, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Spawn Root" unique_id=1446639679]
+position = Vector2(125, 0)
+scale = Vector2(0.48, 0.48)
+texture = ExtResource("4_fwxjn")

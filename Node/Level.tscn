@@ -13,3 +13,4 @@ texture = ExtResource("3_2nifc")
 
 [node name="Player" parent="." unique_id=1015609124 instance=ExtResource("1_bexhn")]
 position = Vector2(102, 84)
+fire_rate = 2.0

@@ -8,12 +8,10 @@ radius = 33.06055
 
 [node name="Bullet" type="Area2D" unique_id=755485718]
 script = ExtResource("1_k0u8w")
-bulletSpeed = 600.0
+bulletSpeed = 900.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=20446180]
+shape = SubResource("CircleShape2D_k0u8w")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=695317740]
 texture = ExtResource("1_xvl41")
-
-[node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=1822929219]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D" unique_id=20446180]
-shape = SubResource("CircleShape2D_k0u8w")
